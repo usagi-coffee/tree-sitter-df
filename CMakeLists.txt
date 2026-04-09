@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.13)
 
 project(tree-sitter-df
-        VERSION "0.0.5"
+        VERSION "0.0.8"
         DESCRIPTION "Df grammar for tree-sitter"
         HOMEPAGE_URL "https://github.com/usagi-coffee/tree-sitter-df"
         LANGUAGES C)

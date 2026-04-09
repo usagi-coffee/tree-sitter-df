@@ -1,7 +1,7 @@
 [package]
 name = "tree-sitter-df"
 description = "Df grammar for tree-sitter"
-version = "0.0.5"
+version = "0.0.8"
 authors = ["Kamil Jakubus <kamil.jakubus@usagi.coffee>"]
 license = "MIT"
 readme = "README.md"

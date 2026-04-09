@@ -14,7 +14,7 @@
     }
   ],
   "metadata": {
-    "version": "0.0.5",
+    "version": "0.0.8",
     "license": "MIT",
     "description": "Df grammar for tree-sitter",
     "authors": [

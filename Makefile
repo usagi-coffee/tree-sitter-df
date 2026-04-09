@@ -1,6 +1,6 @@
 LANGUAGE_NAME := tree-sitter-df
 HOMEPAGE_URL := https://github.com/usagi-coffee/tree-sitter-df
-VERSION := 0.0.5
+VERSION := 0.0.8
 
 # repository
 SRC_DIR := src
